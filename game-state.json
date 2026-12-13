@@ -1,15 +1,14 @@
 {
   "version": 2,
-  "xp": 17319500,
-  "combo": 54,
+  "xp": 17387000,
+  "combo": 55,
   "shield": 100,
-  "maxCombo": 54,
-  "activeDays": 194,
+  "maxCombo": 55,
+  "activeDays": 195,
   "protectedMisses": 50,
   "comboBreaks": 25,
-  "processedThrough": "2026-12-11",
+  "processedThrough": "2026-12-12",
   "dailyCounts": {
-    "2025-11-07": 0,
     "2025-11-08": 0,
     "2025-11-09": 0,
     "2025-11-10": 0,
@@ -409,9 +408,10 @@
     "2026-12-09": 49,
     "2026-12-10": 70,
     "2026-12-11": 64,
-    "2026-12-12": 80
+    "2026-12-12": 138,
+    "2026-12-13": 9
   },
   "lastEvent": "ACTIVE +24 SHIELD",
-  "lastEventDate": "2026-12-11",
+  "lastEventDate": "2026-12-12",
   "lastLevel": 44
 }
