@@ -1,16 +1,14 @@
 {
   "version": 2,
-  "xp": 17392000,
-  "combo": 56,
+  "xp": 17657500,
+  "combo": 58,
   "shield": 100,
-  "maxCombo": 56,
-  "activeDays": 196,
+  "maxCombo": 58,
+  "activeDays": 198,
   "protectedMisses": 50,
   "comboBreaks": 25,
-  "processedThrough": "2026-12-13",
+  "processedThrough": "2026-12-15",
   "dailyCounts": {
-    "2025-11-09": 0,
-    "2025-11-10": 0,
     "2025-11-11": 0,
     "2025-11-12": 0,
     "2025-11-13": 1,
@@ -409,9 +407,11 @@
     "2026-12-11": 64,
     "2026-12-12": 138,
     "2026-12-13": 9,
-    "2026-12-14": 2
+    "2026-12-14": 99,
+    "2026-12-15": 168,
+    "2026-12-16": 0
   },
-  "lastEvent": "7-DAY MILESTONE +2,500 XP",
-  "lastEventDate": "2026-12-13",
-  "lastLevel": 44
+  "lastEvent": "LEVEL UP → 45",
+  "lastEventDate": "2026-12-15",
+  "lastLevel": 45
 }
