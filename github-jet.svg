@@ -14,15 +14,15 @@
 <rect width="1180" height="360" rx="16" fill="url(#bg)"/><rect width="1180" height="360" rx="16" fill="url(#scan)"/><rect x="2" y="2" width="1176" height="356" rx="15" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
 
 <g class="mono">
-  <text x="24" y="29" class="hud"><tspan class="gold">SCORE </tspan><tspan class="white">17,657,500 XP</tspan></text>
+  <text x="24" y="29" class="hud"><tspan class="gold">SCORE </tspan><tspan class="white">17,687,000 XP</tspan></text>
   <text x="276" y="29" class="hud"><tspan class="cyan">LEVEL </tspan><tspan class="white">45 · FORGE MASTER</tspan></text>
-  <text x="650" y="29" class="hud"><tspan class="rose">COMBO </tspan><tspan class="white">x58 FLOW</tspan></text>
+  <text x="650" y="29" class="hud"><tspan class="rose">COMBO </tspan><tspan class="white">x59 FLOW</tspan></text>
   <text x="914" y="29" class="hud"><tspan class="cyan">SHIELD </tspan><tspan class="white">100%</tspan></text>
   <g transform="translate(1048 18)"><rect x="0" y="0" width="8" height="12" rx="2" fill="#22D3EE" opacity="0.95" stroke="#0891B2" stroke-width="0.6"/><rect x="11" y="0" width="8" height="12" rx="2" fill="#22D3EE" opacity="0.95" stroke="#0891B2" stroke-width="0.6"/><rect x="22" y="0" width="8" height="12" rx="2" fill="#22D3EE" opacity="0.95" stroke="#0891B2" stroke-width="0.6"/><rect x="33" y="0" width="8" height="12" rx="2" fill="#22D3EE" opacity="0.95" stroke="#0891B2" stroke-width="0.6"/><rect x="44" y="0" width="8" height="12" rx="2" fill="#22D3EE" opacity="0.95" stroke="#0891B2" stroke-width="0.6"/><rect x="55" y="0" width="8" height="12" rx="2" fill="#22D3EE" opacity="0.95" stroke="#0891B2" stroke-width="0.6"/><rect x="66" y="0" width="8" height="12" rx="2" fill="#22D3EE" opacity="0.95" stroke="#0891B2" stroke-width="0.6"/><rect x="77" y="0" width="8" height="12" rx="2" fill="#22D3EE" opacity="0.95" stroke="#0891B2" stroke-width="0.6"/><rect x="88" y="0" width="8" height="12" rx="2" fill="#22D3EE" opacity="0.95" stroke="#0891B2" stroke-width="0.6"/><rect x="99" y="0" width="8" height="12" rx="2" fill="#22D3EE" opacity="0.95" stroke="#0891B2" stroke-width="0.6"/></g>
   <line x1="20" y1="44" x2="1160" y2="44" stroke="#1E293B"/><line x1="20" y1="44" x2="180" y2="44" stroke="#FACC15" opacity=".8"/><line x1="1000" y1="44" x2="1160" y2="44" stroke="#22D3EE" opacity=".8"/>
 
-  <text x="24" y="66" class="tiny green">STATUS</text><text x="80" y="66" class="tiny white">LEVEL UP → 45</text>
-  <text x="420" y="66" class="tiny cyan">NEXT LEVEL</text><text x="500" y="66" class="tiny white">567,500 XP</text>
+  <text x="24" y="66" class="tiny green">STATUS</text><text x="80" y="66" class="tiny white">ACTIVE TODAY · 8 CONTRIBUTIONS</text>
+  <text x="420" y="66" class="tiny cyan">NEXT LEVEL</text><text x="500" y="66" class="tiny white">538,000 XP</text>
   <text x="684" y="66" class="tiny rose">MAX COMBO</text><text x="760" y="66" class="tiny white">x58</text>
   <text x="870" y="66" class="tiny cyan">SAVES</text><text x="918" y="66" class="tiny white">50</text>
   <text x="1000" y="66" class="tiny muted">BREAKS 25</text>
@@ -403,8 +403,8 @@
 <rect x="1012" y="146" width="13" height="13" rx="2.5" fill="#064E3B" stroke="#34D399" stroke-width="0.7"><title>138 contributions on 2026-12-12</title></rect>
 <rect x="1012" y="163" width="13" height="13" rx="2.5" fill="#064E3B" stroke="#34D399" stroke-width="0.7"><title>9 contributions on 2026-12-13</title></rect>
 <rect x="1012" y="180" width="13" height="13" rx="2.5" fill="#064E3B" stroke="#34D399" stroke-width="0.7"><title>99 contributions on 2026-12-14</title></rect>
-<rect x="1012" y="197" width="13" height="13" rx="2.5" fill="#064E3B" stroke="#34D399" stroke-width="0.7"><title>168 contributions on 2026-12-15</title></rect>
-<rect x="1012" y="214" width="13" height="13" rx="2.5" fill="#0B1220" stroke="#1E293B" stroke-width="0.7"><title>0 contributions on 2026-12-16</title></rect></g>
+<rect x="1012" y="197" width="13" height="13" rx="2.5" fill="#064E3B" stroke="#34D399" stroke-width="0.7"><title>189 contributions on 2026-12-15</title></rect>
+<rect x="1012" y="214" width="13" height="13" rx="2.5" fill="#064E3B" stroke="#34D399" stroke-width="0.7"><title>8 contributions on 2026-12-16</title></rect></g>
 
   <g opacity=".35"><circle cx="28" cy="114" r="1" fill="#7DD3FC"><animate attributeName="opacity" values=".15;1;.15" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="1128" cy="188" r="1" fill="#7DD3FC"><animate attributeName="opacity" values=".15;1;.15" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="78" cy="286" r="1" fill="#7DD3FC"><animate attributeName="opacity" values=".15;1;.15" dur="3.1s" repeatCount="indefinite"/></circle></g>
 
@@ -735,7 +735,7 @@
     </circle>
     <circle cx="899.5" cy="186.5" r="0" fill="none" stroke="#6EE7B7" stroke-width="1.7" opacity="0"><animate attributeName="r" values="0;0;0;0;3;13;0;0;0" keyTimes="0;0.3029;0.3067;0.3092;0.3100;0.3119;0.3141;0.3169;1" dur="20s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;0;0;1;.45;0;0;0" keyTimes="0;0.3029;0.3067;0.3092;0.3100;0.3119;0.3141;0.3169;1" dur="20s" repeatCount="indefinite"/></circle><circle cx="899.5" cy="186.5" r="4" fill="#FFFFFF" opacity="0"><animate attributeName="opacity" values="0;0;0;0;1;.10;0;0;0" keyTimes="0;0.3029;0.3067;0.3092;0.3100;0.3119;0.3141;0.3169;1" dur="20s" repeatCount="indefinite"/></circle>
   </g>
-<g class="combat-shot" data-target-date="2026-12-15" data-target-count="168" data-gun="right">
+<g class="combat-shot" data-target-date="2026-12-15" data-target-count="189" data-gun="right">
     <line x1="737.5" y1="285" x2="1018.5" y2="203.5" stroke="#10B981" stroke-width="3.8" opacity="0" filter="url(#laserGlow)">
       <animate attributeName="x1" values="170.5;721.9;728.5;732.8;734.2;737.5;741.2;746.1;170.5" keyTimes="0;0.3180;0.3218;0.3243;0.3251;0.3270;0.3291;0.3320;1" dur="20s" repeatCount="indefinite" calcMode="linear"/>
       <animate attributeName="opacity" values="0;0;0;0;0.94;.18;0;0;0" keyTimes="0;0.3180;0.3218;0.3243;0.3251;0.3270;0.3291;0.3320;1" dur="20s" repeatCount="indefinite"/>
