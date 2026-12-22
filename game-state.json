@@ -1,15 +1,14 @@
 {
   "version": 2,
-  "xp": 18266500,
-  "combo": 62,
-  "shield": 60,
-  "maxCombo": 62,
-  "activeDays": 202,
+  "xp": 18306500,
+  "combo": 63,
+  "shield": 84,
+  "maxCombo": 63,
+  "activeDays": 203,
   "protectedMisses": 51,
   "comboBreaks": 25,
-  "processedThrough": "2026-12-20",
+  "processedThrough": "2026-12-21",
   "dailyCounts": {
-    "2025-11-16": 0,
     "2025-11-17": 1,
     "2025-11-18": 0,
     "2025-11-19": 0,
@@ -407,11 +406,12 @@
     "2026-12-16": 124,
     "2026-12-17": 108,
     "2026-12-18": 158,
-    "2026-12-19": 97,
+    "2026-12-19": 100,
     "2026-12-20": 0,
-    "2026-12-21": 0
+    "2026-12-21": 34,
+    "2026-12-22": 0
   },
-  "lastEvent": "MISS ABSORBED -40 SHIELD",
-  "lastEventDate": "2026-12-20",
+  "lastEvent": "7-DAY MILESTONE +2,500 XP",
+  "lastEventDate": "2026-12-21",
   "lastLevel": 46
 }
