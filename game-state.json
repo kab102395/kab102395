@@ -1,15 +1,14 @@
 {
   "version": 2,
-  "xp": 18881500,
-  "combo": 67,
-  "shield": 20,
-  "maxCombo": 67,
-  "activeDays": 207,
+  "xp": 19183500,
+  "combo": 68,
+  "shield": 44,
+  "maxCombo": 68,
+  "activeDays": 208,
   "protectedMisses": 53,
   "comboBreaks": 25,
-  "processedThrough": "2026-12-27",
+  "processedThrough": "2026-12-28",
   "dailyCounts": {
-    "2025-11-23": 0,
     "2025-11-24": 0,
     "2025-11-25": 0,
     "2025-11-26": 0,
@@ -409,9 +408,10 @@
     "2026-12-25": 24,
     "2026-12-26": 0,
     "2026-12-27": 0,
-    "2026-12-28": 0
+    "2026-12-28": 217,
+    "2026-12-29": 84
   },
-  "lastEvent": "MISS ABSORBED -40 SHIELD",
-  "lastEventDate": "2026-12-27",
-  "lastLevel": 46
+  "lastEvent": "LEVEL UP → 47",
+  "lastEventDate": "2026-12-28",
+  "lastLevel": 47
 }
